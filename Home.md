@@ -8,18 +8,16 @@ Authors:
 
 ## Overview
 ### Summary
-Provide a 1-3 sentence description of the project here.
+This is an application that helps people to play/organize Dungeon & Dragon (D&D). The application's interface will consist of 4 options (character sheets, dice rolling, Dungeon Master Tools, and Store Image). The application will store locally on your device for now.
 
 ### Platforms
-Describe the platform you intend your app to run on. By default, we expect it to run on an iOS device.
+Android
 
 ## Background and motivation
-Discuss any background or motivation for the project. For example, what problem do you see and how does your application attempt to address it.
+We wanted to make an application that can help people set up D&D games with their friends and to make it easy for new people to join in.
 
 ## Features
-Provide a list of your application’s features and which team member is responsible for that feature. You should have at least the same number of features as team members, but you can have more. I will not look for the implementation of other features so you can list them for future reference.
 
-Describe the purpose of each feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
 
 ## Progress
 ### Check-in 1
