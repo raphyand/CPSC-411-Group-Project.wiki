@@ -1,10 +1,10 @@
 # Project Title
 
 Authors:
-1. Developer 1 name (developer1@csu.fullerton.edu)
-2. Developer 2 name (developer2@csu.fullerton.edu)
-3. Developer 3 name (developer3@csu.fullerton.edu)
-4. Developer 4 name (developer4@csu.fullerton.edu)
+1. Erik Truong (eriktruong@csu.fullerton.edu)
+2. Raphael S. Andaya (raphyand@csu.fullerton.edu)
+3. Arely De Leon (arelydeleon97@csu.fullerton.edu)
+4. Elizabeth Hernandez Reynoso (ehernandez53@csu.fullerton.edu)
 
 ## Overview
 ### Summary
