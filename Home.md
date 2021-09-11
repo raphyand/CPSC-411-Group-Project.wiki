@@ -1,4 +1,4 @@
-# Project Title
+# Dungeon & Dragon App
 
 Authors:
 1. Erik Truong (eriktruong@csu.fullerton.edu)
@@ -17,6 +17,20 @@ Android
 We wanted to make an application that can help people set up D&D games with their friends and to make it easy for new people to join in.
 
 ## Features
+### Character Sheets
+There will be a template for players to put in background information and attributes regarding their characters
+
+### Dice
+This menu will allow you to choose different dice. An implementation of a dice will appear on the screen "rolling" and then displaying the result.
+
+### Dungeon/Game Master Tools
+This will have options to make the make the story, create monster sheets and tokens.
+
+### Image Importing
+Store images for character sheets/Dungeon Masters to pull from
+
+
+##  
 
 
 ## Progress
