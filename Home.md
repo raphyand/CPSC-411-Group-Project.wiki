@@ -41,10 +41,11 @@ Describe the changes made to your code since the last check-in. List any issues 
 #### Todo list:
 1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
 
-#### Developer 2 name:
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
+#### Raphael S. Andaya:
+Set up the GitHub team page and transferred previous team's repo kanban board to this current kanban board.  Established my system with this repo and its Android Studio Project.
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+1. Set up a working Dice-feature prototype, including D20, D10, D12, D6, D3.
+2. Plan out the overall app architecture.
 
 #### Developer 3 name:
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
