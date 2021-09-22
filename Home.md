@@ -35,11 +35,13 @@ Store images for character sheets/Dungeon Masters to pull from
 
 ## Progress
 ### Check-in 1
-#### Developer 1 name:
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
+#### Erik Truong:
+Successfully cloned the github repository into local android studios. Added an abstract list of the character sheet that will be implemented later on in the MainActivity window.
 
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+1. Finalize the character sheet with methods and members within the abstract class
+2. Ask professor for guidance on specific parts of the of the file
+3. debug any problems with the program/file 
 
 #### Raphael S. Andaya:
 Set up the GitHub team page and transferred previous team's repo kanban board to this current kanban board.  Established my system with this repo and its Android Studio Project.
